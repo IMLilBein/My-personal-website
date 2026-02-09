@@ -1,4 +1,6 @@
-# Welcome to MkDocs
+# Mine Page
+
+Hi I am you know who.
 
 For full documentation visit [mkdocs.org](https://www.mkdocs.org).
 
