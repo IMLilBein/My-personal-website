@@ -83,3 +83,36 @@ This material was developed by the RCDS team at ECRI.
 <!-- Images are similar but begin with an exclamation point ![ALT TEXT](URL) -->
 
 ![ECRI logo](docs/assets/ecri-banner.png)
+
+<table>
+<thead>
+<tr>
+<th>Monday<th>
+<th>Tuesday<th>
+<th>周三<th>
+<th>周四<th>
+<th>周五<th>
+<th>周六<th>
+<th>周日<th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Study</td>
+<td>Study</td>
+<td>Study</td>
+<td>Study</td>
+<td>Study</td>
+<td>Study</td>
+<td>Study</td>
+</tr>
+</tbody>
+</table>
+
+| foo | bar |
+| --- | --- |
+| baz | bim |
+
+| 周一 | 周二 | 周三 | 周四 |
+| --- | --- | --- | --- |
+| baz | bim | xxx | xxx |
