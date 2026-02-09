@@ -4,6 +4,8 @@ Hi I am you know who.
 
 For full documentation visit [mkdocs.org](https://www.mkdocs.org).
 
+![The ECRI BANNER](assets/ecri-banner.png)
+
 ## Commands
 
 * `mkdocs new [dir-name]` - Create a new project.
